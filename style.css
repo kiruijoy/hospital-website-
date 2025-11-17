@@ -1,0 +1,21 @@
+/* Simple responsive styling */
+:root{--max-w:1100px;--accent:#0b6}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, Arial, sans-serif;line-height:1.5;margin:0;color:#111}
+.container{max-width:var(--max-w);margin:0 auto;padding:18px}
+.site-header{background:var(--accent);padding:18px;color:#fff}
+.site-header h1{margin:0;font-size:1.6rem}
+.tag{opacity:0.95;margin-top:6px}
+.nav{display:flex;gap:12px;flex-wrap:wrap;background:#f7f7f7;padding:10px;border-bottom:1px solid #eee}
+.nav a{text-decoration:none;padding:6px 8px;border-radius:6px;color:var(--accent)}
+.hero{padding:18px 0}
+.services-preview ul{columns:2;list-style:disc;margin-left:18px}
+.price-table{width:100%;border-collapse:collapse;margin-top:12px}
+.price-table th, .price-table td{border:1px solid #ddd;padding:8px;text-align:left}
+.profiles .profile{border:1px solid #eee;padding:12px;border-radius:8px;margin-bottom:12px;background:#fff}
+.site-footer{background:#222;color:#fff;padding:14px;margin-top:18px}
+.contact-card form{display:grid;gap:8px;max-width:600px}
+.contact-card label{display:block}
+.contact-card input, .contact-card textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:6px}
+.contact-card button{padding:10px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+@media (max-width:600px){ .services-preview ul{columns:1} .nav{justify-content:flex-start} }
